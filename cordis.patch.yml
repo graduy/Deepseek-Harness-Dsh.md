@@ -1,0 +1,6 @@
+# dsh-project-memory bundle patch: inserts the DSH.md project-memory plugin row
+# into the profile's composition. The package name in this row must match the
+# package.json "name" so the loader resolves it to lib/index.js.
+- insert:
+    - id: dsh-project-memory
+      name: dsh-project-memory
